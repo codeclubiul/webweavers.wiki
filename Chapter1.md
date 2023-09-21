@@ -3,13 +3,13 @@
 
 Welcome to the first round of our competition! Before you dive in, here are some essential details you need to know:
 
-Figma File : [Downlaod](https://github.com/codeclubiul/webweavers/releases/download/v1/Chapter1UI.fig)
+Figma File : [Download](https://github.com/codeclubiul/webweavers/releases/download/v1/Chapter1UI.fig)
 
 ## 📝 Registration & Submission
 
 - **Registeration Form:** [Registration Form](https://forms.gle/rJv3g4zGphQNvimB9)
 - **Submission Form :** [Submission Form](https://forms.gle/vc52VqbQyb2CQjdd9)
-- **Ask Your Doubts:** [Q&A - Chapter 1](https://github.com/codeclubiul/webweavers/issues/2)
+- **Ask Your Doubts:** [Q&A - Chapter 1](https://github.com/codeclubiul/webweavers/discussions/4)
 
 ## 📅 Timeline
 
@@ -33,7 +33,7 @@ Figma File : [Downlaod](https://github.com/codeclubiul/webweavers/releases/downl
 12. **Hosting:** Host your website on platforms like Vercel or Netlify or whatever you prefer.
 13. **Submission:** Ensure both your website URL and GitHub repo URL are submitted before the deadline.
 14. **Evaluation:** Evaluations commence after 11 AM, 25/09/2023. So you can Submit your links as soon as they're ready.
-15. **Queries:** For any questions or doubts, refer to the [Q&A - Chapter 1](https://github.com/codeclubiul/webweavers/issues/2).
+15. **Queries:** For any questions or doubts, refer to the [Q&A - Chapter 1](https://github.com/codeclubiul/webweavers/discussions/4).
 
 ## 🛠 Resources
 
