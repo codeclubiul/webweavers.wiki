@@ -1,7 +1,9 @@
 
 # 📘 Chapter - 1: The Basics
 
-Welcome to the first round of our competition! Before you dive in, here are some essential details you need to know:
+Welcome to the first round of our WebWeavers! Before you dive in, here are some essential details you need to know:
+
+This is not a competition so you can ask for help in various communities and groups if you face any errors.
 
 Figma File : [Download](https://github.com/codeclubiul/webweavers/releases/download/v1/Chapter1UI.fig)
 
