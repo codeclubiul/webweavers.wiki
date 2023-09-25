@@ -17,7 +17,7 @@ Figma File : [Download](https://github.com/codeclubiul/webweavers/releases/downl
 
 - 📌 **Registration Deadline:** 22/09/23
 - 📁 **Figma File Release:** 22/09/23
-- 🚀 **Submission Deadline:** 11 AM, 25/09/23
+- 🚀 **Submission Deadline:** 11 AM, 28/09/23
 
 ## 📜 Rules
 
