@@ -1,4 +1,6 @@
 
+**NOTE : This event is completed . However if you want you can still try it**
+
 # 📘 Chapter - 1: The Basics
 
 Welcome to the first round of our WebWeavers! Before you dive in, here are some essential details you need to know:
@@ -9,8 +11,8 @@ Figma File : [Download](https://github.com/codeclubiul/webweavers/releases/downl
 
 ## 📝 Registration & Submission
 
-- **Registeration Form:** [Registration Form](https://forms.gle/rJv3g4zGphQNvimB9)
-- **Submission Form :** [Submission Form](https://forms.gle/vc52VqbQyb2CQjdd9)
+- **Registeration Form:** [CLOSED]
+- **Submission Form :** [CLOSED]
 - **Ask Your Doubts:** [Q&A - Chapter 1](https://github.com/codeclubiul/webweavers/discussions/5)
 
 ## 📅 Timeline
